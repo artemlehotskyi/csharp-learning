@@ -31,6 +31,7 @@ apart and never overlap.
 | 04 | Classes and objects | classes, constructor overloads, read-only properties, const members | ✅ 6 / 6 |
 | 05 | Inheritance and polymorphism | base and derived classes, virtual/override, abstract classes, interfaces | ✅ 3 / 3 |
 | 06 | Collections | Dictionary, Stack for undo/redo, Queue, HashSet | ✅ 3 / 3 |
+| 07 | Exceptions and design patterns | try/catch/finally, throwing exceptions, interface-based price rules | ✅ 4 / 4 |
 
 ---
 
@@ -58,7 +59,8 @@ csharp-learning/
 │       ├── lab03/
 │       ├── lab04/
 │       ├── lab05/
-│       └── lab06/
+│       ├── lab06/
+│       └── lab07/
 └── learning/
     ├── 01-basics/       — types, expressions, control flow
     ├── 02-oop/          — classes, interfaces, inheritance
